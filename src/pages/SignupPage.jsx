@@ -1,7 +1,7 @@
 import AuthLayout from '../components/Auth/AuthLayout';
 
-const LoginPage = () => {
-  return <AuthLayout />;
+const SignupPage = () => {
+  return <AuthLayout initialMode="signup" />;
 };
 
-export default LoginPage;
+export default SignupPage;
